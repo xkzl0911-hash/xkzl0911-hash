@@ -1,5 +1,5 @@
 # 김의연
-
+Semiconductor Science Major, Dongguk University
 ## 학부 과제
 
 | 과목 분야 | 과제 | 설계 내용 | 보고서 |
