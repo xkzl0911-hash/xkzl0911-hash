@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Euiyeon Kim — Circuit Design</title>
+  <desc id="desc">Navy header with a teal integrated-circuit outline and analog and digital signal traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e30"/><stop offset="1" stop-color="#08121f"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#96b4ce" stroke-opacity=".045"/></pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54d8c6"/><stop offset="1" stop-color="#6095de"/></linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#grid)"/>
+  <path d="M48 49h36" stroke="#54d8c6" stroke-width="3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="99" y="54" font-size="13" font-weight="600" letter-spacing="3" fill="#8fa9bf">CIRCUIT DESIGN</text>
+    <text x="46" y="132" font-size="56" font-weight="650" letter-spacing="2" fill="#eef5fb">EUIYEON KIM</text>
+    <text x="49" y="174" font-size="16" letter-spacing="2.2" fill="#8fa9bf">ANALOG / MIXED-SIGNAL / MEMORY</text>
+    <path d="M49 207h520" stroke="#263c50"/>
+    <text x="49" y="239" font-size="13" letter-spacing="1.1" fill="#66839c">DONGGUK UNIVERSITY</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#2c5267" stroke-width="1.5">
+      <path d="M727 99h64l27 27h52M734 189h68l20-20h48M1012 104h49l26-26h64M1012 176h43l34 34h62"/>
+      <path d="M894 70V44h-62M921 70V29M948 70V44h55M894 210v28h-62M921 210v41M948 210v28h55"/>
+    </g>
+    <rect x="870" y="70" width="142" height="140" rx="12" stroke="#54d8c6" stroke-width="1.7"/>
+    <rect x="886" y="86" width="110" height="108" rx="5" stroke="#2c5267"/>
+    <g stroke="#659bb2" stroke-width="2">
+      <path d="M858 98h12m-12 28h12m-12 28h12m-12 28h12M1012 98h12m-12 28h12m-12 28h12m-12 28h12"/>
+    </g>
+    <path d="M897 127c8-30 16-30 24 0s16 30 24 0 16-30 24 0h16" stroke="url(#accent)" stroke-width="2.3"/>
+    <path d="M897 170h15v-16h22v16h22v-16h22v16h7" stroke="#6095de" stroke-width="1.8"/>
+    <g fill="#54d8c6" stroke="none"><circle cx="727" cy="99" r="3"/><circle cx="734" cy="189" r="3"/><circle cx="1151" cy="78" r="3"/><circle cx="1151" cy="210" r="3"/></g>
+  </g>
+</svg>
